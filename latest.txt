@@ -1,0 +1,5 @@
+version=0.3.0
+file=iClearCapture-Setup-0.3.0.exe
+sha256=df0a34ac15ec52745502791dfe3f98f7d821096b4f4b940acb699712553d6a0b
+ocrfile=iClearCapture-ocr.zip
+ocrsha256=8c0ebd63dee3a9995644e9f1008f6bd2324361e174c386c826a8c334e6e8f578
